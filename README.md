@@ -17,7 +17,7 @@ Welcome to my GitHub profile! 🚀
 - 💬 Ask me about Web Development, React, Next.js, Node.js, Python, and Backend Development.
 - 📂 Explore my projects: [GitHub](https://github.com/aadishh)
 - 📫 Reach me at: **adishbhat234@gmail.com**
-- 📄 [View My Resume](https://drive.google.com/file/d/1Z7mLvbmpfkvwo_3aMOaWejyJ6fMHprPE/view?usp=drive_link)
+- 📄 [View My Resume](https://docs.google.com/document/d/1PEKZGt4V_jQScuylHK8Xeg4pfAdMD-LN/edit?usp=sharing&ouid=115696919727128852726&rtpof=true&sd=true)
 
 ---
 
