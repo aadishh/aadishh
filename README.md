@@ -79,16 +79,6 @@ Welcome to my GitHub profile! 🚀
     <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="Gmail" />
   </a>
 </div>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aadishh&show_icons=true&theme=dracula&hide_border=false" height="150" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=aadishh&locale=en&layout=compact&card_width=320&langs_count=8&theme=dracula&hide_border=false" height="150" alt="Most Used Languages" />
-</div>
-
 ---
 
 <div align="center">
